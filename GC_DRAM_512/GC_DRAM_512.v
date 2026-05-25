@@ -15,6 +15,7 @@ module gc_edram_model_512 #(
     output reg  [DATA_WIDTH-1:0]  dout          
 );
 
+
     reg [DATA_WIDTH-1:0] mem [0:NUM_LINES-1];
     integer drt_values [0:NUM_LINES-1]; // Populated hierarchically by Top-Level
     integer decay_counters [0:NUM_LINES-1];

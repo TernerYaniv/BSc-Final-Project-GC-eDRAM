@@ -1,5 +1,5 @@
 xrun(64): 23.09-s013: (c) Copyright 1995-2024 Cadence Design Systems, Inc.
-TOOL:	xrun(64)	23.09-s013: Started on Mar 19, 2026 at 10:52:43 UTC
+TOOL:	xrun(64)	23.09-s013: Started on Mar 22, 2026 at 15:01:53 UTC
 xrun
 	OPT_GC_DRAM_4096.v
 	OPT_GC_DRAM_4096_TB.v
@@ -44,6 +44,8 @@ SOFTINCLUDE $EMXHOME/emxinterface/cds.lib
 |
 xmvlog: *W,DLCVAR (/tools/rubyeda/RubySKILL/r20251120.2/cds.site.lib,15): cds.lib Invalid environment variable ''.
 file: OPT_GC_DRAM_4096.v
+	module worklib.gc_edram_model_512:v
+		errors: 0, warnings: 0
 	module worklib.gc_edram_model_4096:v
 		errors: 0, warnings: 0
 	module worklib.gc_lut_512:v
@@ -91,25 +93,27 @@ xmvlog_cg: *W,DLCVAR (/tools/rubyeda/RubySKILL/r20251120.2/cds.site.lib,15): cds
 			streams:   3, words:  1671
 		worklib.gc_lut_512:v <0x7fc49975>
 			streams:   2, words:  1183
-		worklib.gc_edram_model_4096:v <0x068b7f1c>
-			streams:   9, words:  5105
 		worklib.OPT_GC_DRAM_4096_TB:v <0x1c197c58>
 			streams:  10, words: 14261
 		worklib.OPT_GC_DRAM_4096:v <0x285c5f73>
 			streams:   1, words:   531
+		worklib.gc_edram_model_4096:v <0x1ac4165c>
+			streams:   7, words:  2614
+		worklib.gc_edram_model_512:v <0x2cb1b398>
+			streams:   8, words:  4816
 	Building instance specific data structures.
 	Loading native compiled code:     .................... Done
 	Design hierarchy summary:
 		                 Instances  Unique
-		Modules:                 6       5
-		Registers:              25      21
-		Scalar wires:            8       -
-		Vectored wires:          8       -
-		Always blocks:           8       7
-		Initial blocks:          5       4
-		Cont. assignments:       0       2
+		Modules:                14       6
+		Registers:              70      24
+		Scalar wires:           24       -
+		Vectored wires:         20       -
+		Always blocks:          23       8
+		Initial blocks:         13       5
+		Cont. assignments:      18       8
 		Pseudo assignments:      7       -
-		Process Clocks:          2       2
+		Process Clocks:          9       2
 		Simulation timescale:  1ps
 	Writing initial simulation snapshot: worklib.OPT_GC_DRAM_4096_TB:v
 SOFTINCLUDE $XPEDION/aa/cds.lib
@@ -153,6 +157,4 @@ Time 2055000: Read operation triggered.
 -----------------------------------------------------
 Simulation complete via $finish(1) at time 2055 NS + 0
 ./OPT_GC_DRAM_4096_TB.v:106         $finish;
-xcelium> ^C
-xcelium> exit
-TOOL:	xrun(64)	23.09-s013: Exiting on Mar 19, 2026 at 11:19:22 UTC  (total: 00:26:39)
+xcelium> 

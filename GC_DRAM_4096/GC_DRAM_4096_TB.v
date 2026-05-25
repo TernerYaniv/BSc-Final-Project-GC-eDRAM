@@ -72,7 +72,7 @@ module gc_edram_model_4096_TB;
         re = 1;
 
         // read every 2 cycles first and last mem
-        repeat(200)begin
+        repeat(2000)begin
         @(posedge clk);
         read_addr = 12'd0;
         #1; 

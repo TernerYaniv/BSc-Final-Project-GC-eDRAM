@@ -1,1 +1,2 @@
-s1(19Mar2026:11:35:35):  xrun GC_DRAM_4096.v GC_DRAM_4096_TB.v +access+rwc -gui -clean 
+s1(23Mar2026:15:36:44):  xrun GC_DRAM_4096.v GC_DRAM_4096_TB.v +access+rwc -gui -clean 
+s2(23Mar2026:15:42:06):  xrun GC_DRAM_4096.v GC_DRAM_4096_TB.v +access+rwc -gui -clean 

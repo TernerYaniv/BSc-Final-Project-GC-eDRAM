@@ -1,5 +1,7 @@
 ../GC_DRAM_4096/GC_DRAM_4096.v
 /project/tsmc65/users/schiffe/ws/Final_Project/GC_DRAM_4096/GC_DRAM_4096.v
+../GC_DRAM_512/GC_DRAM_512.v
+/project/tsmc65/users/schiffe/ws/Final_Project/GC_DRAM_512/GC_DRAM_512.v
 ../LUT_512/LUT_512.v
 /project/tsmc65/users/schiffe/ws/Final_Project/LUT_512/LUT_512.v
 ../SRAM_512/SRAM_512.v
