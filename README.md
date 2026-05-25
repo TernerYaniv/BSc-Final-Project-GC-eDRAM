@@ -68,7 +68,7 @@ The waveform below illustrates the transient discharge profile of an unmanaged s
 ### Row-Level DRT Array Distribution
 By profiling the rows based on their worst-case inner bits and importing the results back into Cadence Virtuoso Maestro, we extract the row-level Gaussian bell curve. This distribution clearly shows the statistical simulation spectrum and the decay profile on the left tail, which our architecture effectively neutralizes:
 
-![Cadence Virtuoso Maestro Row-Level DRT Histogram Distribution](pictures/mc_DRT_simulation_16384.png)
+![Cadence Virtuoso Maestro Row-Level DRT Histogram Distribution](pictures/mc_DRT_16384.png)
 
 ---
 
