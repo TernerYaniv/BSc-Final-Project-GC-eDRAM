@@ -31,7 +31,7 @@ We designed a hierarchical, smart memory controller in SystemVerilog that integr
 ### System Architecture & Block Diagram
 The smart wrapper manages data routing, address multiplexing, and adaptive power-gating logic according to the following hardware block layout:
 
-![Memory Controller Architecture Block Diagram](docs/controller_block.png)
+![Memory Controller Architecture Block Diagram](pictures/OPT_DRT_GC_DRAM_SCHEMATIC.png)
 
 1. **`OPT_GC_DRAM_4096` (Top-Level Controller):** The main control wrapper handling external CPU handshake signals.
 2. **`gc_edram_macro_4096`:** A structural 4096-line eDRAM array, divided into 8 interleaved banks of 512 lines each.
@@ -63,12 +63,12 @@ To evaluate systemic performance, a global 32K Monte Carlo single-cell simulatio
 ### Single-Cell Decay Dynamics
 The waveform below illustrates the transient discharge profile of an unmanaged single memory node, highlighting the severe sub-threshold voltage drop over time:
 
-![Single-Cell Storage Node Volumetric Decay Waveform](docs/single_cell_decay.png)
+![Single-Cell Storage Node Volumetric Decay Waveform](pictures/cell_DRT.png)
 
 ### Row-Level DRT Array Distribution
-By profiling the 512 rows based on their worst-case inner bits and importing the results back into Cadence Virtuoso Maestro, we extract the row-level half-Gaussian bell curve. This distribution clearly shows the severe decay profile on the left tail, which our architecture effectively neutralizes:
+By profiling the rows based on their worst-case inner bits and importing the results back into Cadence Virtuoso Maestro, we extract the row-level Gaussian bell curve. This distribution clearly shows the statistical simulation spectrum and the decay profile on the left tail, which our architecture effectively neutralizes:
 
-![Cadence Virtuoso Maestro Row-Level DRT Histogram Distribution](docs/row_drt_distribution.png)
+![Cadence Virtuoso Maestro Row-Level DRT Histogram Distribution](pictures/mc_DRT_simulation_16384.png)
 
 ---
 
