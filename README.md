@@ -74,6 +74,8 @@ By profiling the rows based on their worst-case inner bits and importing the res
 
 ## 🧪 Simulation & Verification Results
 
+**Verification focus:** Retention-time decay modeling, statistical stimulus generation, and end-to-end data integrity checks across the GC-eDRAM and SRAM read paths.
+
 A robust verification environment was built to prove the architecture's reliability. We utilized Python to generate statistical DRT distributions, mimicking Monte Carlo variations, and injected these parameters hierarchically into the deep structural banks.
 
 The testbenches actively monitor the volatility of the cells. By injecting strategic time delays (exceeding the known DRT thresholds of the weak cells), we proved that while the internal eDRAM data decays to a corrupted 'X' state, the Top-Level controller successfully masks this failure and outputs the correct data from the SRAM bypass.
